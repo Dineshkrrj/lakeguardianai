@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-dotenv
+python-multipart
+earthengine-api
+google-auth
+pydantic
